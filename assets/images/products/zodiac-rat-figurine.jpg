@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+  <rect width="1000" height="750" fill="#0f0c18"/>
+  <rect x="24" y="24" width="952" height="702" fill="none" stroke="#c6a15b" stroke-width="2" opacity="0.55"/>
+  <text x="500" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#e8dcc0">Rat Figurine</text>
+  <text x="500" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#9c93ad">Zodiac Series</text>
+</svg>
